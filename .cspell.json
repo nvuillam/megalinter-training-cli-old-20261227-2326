@@ -5,6 +5,7 @@
     "**/.git/**",
     "**/.pnpm-lock.json",
     ".vscode",
+    "kwame",
     "megalinter",
     "package-lock.json",
     "report"
@@ -14,8 +15,10 @@
   "words": [
     "artipacked",
     "jscpd",
+    "kwame",
     "megalinter",
     "nocasematch",
+    "octo",
     "oxsecurity",
     "shopt",
     "skipfix",

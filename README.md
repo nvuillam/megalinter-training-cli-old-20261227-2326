@@ -7,7 +7,7 @@ The command-line client of Patchwork, kept in its own repository by the team of 
 It prints the pull requests waiting for you, in your terminal.
 ## Usage
 
-```
+```text
 patchwork-cli mine --repo octo/demo
 ```
 
